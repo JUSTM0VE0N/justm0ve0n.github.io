@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+<rect width="640" height="280" fill="#eff6ff"/>
+<path d="M0 236H640M0 246H640" stroke="#dbeafe" stroke-width="3"/>
+<text x="320" y="163" text-anchor="middle" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="66" font-weight="700">OCSC</text>
+</svg>
